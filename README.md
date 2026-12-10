@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://pointbloom-tau.vercel.app"><img src="cards/tile-1.svg" width="32.5%" alt="pointbloom"></a>
-  <a href="https://github.com/ThatPandaBean/workout"><img src="cards/tile-2.svg" width="32.5%" alt="workout"></a>
+  <a href="https://midiblock.vercel.app"><img src="cards/tile-1.svg" width="32.5%" alt="midiblock"></a>
+  <a href="https://pointbloom-tau.vercel.app"><img src="cards/tile-2.svg" width="32.5%" alt="pointbloom"></a>
   <a href="https://github.com/ThatPandaBean?tab=repositories"><img src="cards/tile-3.svg" width="32.5%" alt="All repositories"></a>
 </p>
 
@@ -15,15 +15,15 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/ThatPandaBean/midiblock"><img src="cards/repo-midiblock.svg" width="100%" alt="midiblock repository"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/ThatPandaBean/pointbloom"><img src="cards/repo-pointbloom.svg" width="100%" alt="pointbloom repository"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/ThatPandaBean/workout"><img src="cards/repo-workout.svg" width="100%" alt="workout repository"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/ThatPandaBean/cursor-swarm"><img src="cards/repo-cursor-swarm.svg" width="100%" alt="cursor-swarm repository"></a>
 </p>
 
 <p align="center">
