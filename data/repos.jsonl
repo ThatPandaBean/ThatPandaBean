@@ -1,4 +1,4 @@
-{"public_repos":6}
-{"description":"Turn MIDI, audio or video into a Minecraft note block build you can ride in a minecart, in your browser","homepage":"https://midiblock.vercel.app","language":"Python","name":"midiblock","pushed":"2026-12-10T12:45:47Z","stars":0,"url":"https://github.com/ThatPandaBean/midiblock"}
+{"public_repos":7}
+{"description":"Shrink big videos and audio to a size you can send: drop a file, pick a size on the wheel. Desktop app (FFmpeg) and browser version (ffmpeg.wasm).","homepage":"https://crunchwheel.vercel.app","language":"HTML","name":"crunchwheel","pushed":"2026-12-11T11:40:39Z","stars":0,"url":"https://github.com/ThatPandaBean/crunchwheel"}
+{"description":"Turn MIDI, audio or video into a Minecraft note block build you can ride in a minecart, in your browser","homepage":"https://midiblock.vercel.app","language":"Python","name":"midiblock","pushed":"2026-12-11T10:47:53Z","stars":0,"url":"https://github.com/ThatPandaBean/midiblock"}
 {"description":"Turn a photo into fuzzy point art, in your browser","homepage":"https://pointbloom-tau.vercel.app","language":"HTML","name":"pointbloom","pushed":"2026-12-10T08:58:20Z","stars":0,"url":"https://github.com/ThatPandaBean/pointbloom"}
-{"description":"Push/pull/legs, daily abs and Couch to 5K home-screen app","homepage":null,"language":"HTML","name":"workout","pushed":"2026-11-27T10:44:31Z","stars":0,"url":"https://github.com/ThatPandaBean/workout"}
